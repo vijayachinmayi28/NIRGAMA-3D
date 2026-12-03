@@ -1,0 +1,6 @@
+# NIRGAMA 3D - Python dependencies (installed by start.bat into .venv)
+fastapi>=0.110
+uvicorn>=0.27
+websockets>=12.0
+numpy>=1.26
+httpx>=0.27

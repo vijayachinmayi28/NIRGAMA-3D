@@ -1,0 +1,113 @@
+[
+  {
+    "id": "demo_workshop_fire",
+    "name": "Workshop fire, east exit blocked",
+    "description": "Fire starts in the ground-floor workshop while the east stairwell exit is blocked. Compare nearest-exit routing with capacity-aware routing, then ask the agent.",
+    "building_id": "two_floor_teaching_block",
+    "scenario": {
+      "name": "Workshop fire, east exit blocked",
+      "strategy": "nearest",
+      "behaviour": "mixed",
+      "distribution": "default",
+      "fire": {
+        "floor": "F0",
+        "x": 30,
+        "y": 4,
+        "start_time": 5
+      },
+      "blocked_connections": [
+        "ex_east"
+      ],
+      "seed": 7
+    }
+  },
+  {
+    "id": "drill_no_fire",
+    "name": "Evacuation drill (no fire)",
+    "description": "Plain drill with the default occupancy. Shows stairs and exits as the capacity bottlenecks.",
+    "building_id": "two_floor_teaching_block",
+    "scenario": {
+      "name": "Drill",
+      "strategy": "nearest",
+      "behaviour": "guided",
+      "seed": 3
+    }
+  },
+  {
+    "id": "corridor_fire_first_floor",
+    "name": "First-floor corridor fire, west stair blocked",
+    "description": "Hard case: fire in the first-floor corridor and the west staircase unavailable. Some occupants cannot be saved by any routing.",
+    "building_id": "two_floor_teaching_block",
+    "scenario": {
+      "name": "F1 corridor fire",
+      "strategy": "nearest",
+      "behaviour": "mixed",
+      "fire": {
+        "floor": "F1",
+        "x": 10,
+        "y": 10,
+        "start_time": 5
+      },
+      "blocked_connections": [
+        "st_west"
+      ],
+      "seed": 11
+    }
+  },
+  {
+    "id": "mall_demo_fire_exit_blocked",
+    "name": "Mall: concourse fire, main entrance + east exit blocked",
+    "description": "Fire ignites in the ground-floor concourse while the main entrance and east emergency exit are unavailable. Compare nearest-exit with the optimised strategies, then ask the agent.",
+    "building_id": "shopping_mall_three_floor",
+    "scenario": {
+      "name": "Mall concourse fire",
+      "strategy": "nearest",
+      "behaviour": "mixed",
+      "distribution": "default",
+      "fire": {
+        "floor": "G",
+        "x": 30,
+        "y": 18,
+        "start_time": 5
+      },
+      "blocked_connections": [
+        "ex_main",
+        "ex_east"
+      ],
+      "seed": 5
+    }
+  },
+  {
+    "id": "mall_drill",
+    "name": "Mall: evacuation drill (no fire)",
+    "description": "Plain drill with default occupancy across three floors. Shows stairs and exits as capacity bottlenecks.",
+    "building_id": "shopping_mall_three_floor",
+    "scenario": {
+      "name": "Mall drill",
+      "strategy": "nearest",
+      "behaviour": "guided",
+      "seed": 3
+    }
+  },
+  {
+    "id": "mall_upper_fire_stair_blocked",
+    "name": "Mall: Level 1 fire, west staircase blocked",
+    "description": "Fire on Level 1 near the west stairwell with the G-L1 west staircase unavailable; upper-floor occupants must use the east stairs.",
+    "building_id": "shopping_mall_three_floor",
+    "scenario": {
+      "name": "Mall L1 fire",
+      "strategy": "nearest",
+      "behaviour": "mixed",
+      "fire": {
+        "floor": "L1",
+        "x": 10,
+        "y": 18,
+        "start_time": 5
+      },
+      "blocked_connections": [
+        "st_w_g_l1"
+      ],
+      "seed": 5
+    }
+  }
+]

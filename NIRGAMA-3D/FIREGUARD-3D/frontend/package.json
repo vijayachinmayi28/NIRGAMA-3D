@@ -1,0 +1,19 @@
+{
+  "name": "nirgama-3d-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "React + Three.js interface for NIRGAMA 3D",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.21.5"
+  }
+}

@@ -1,0 +1,649 @@
+{
+  "schema_version": "0.1.0",
+  "id": "two_floor_teaching_block",
+  "name": "Two-Floor Teaching Block (sample)",
+  "description": "Fictional 40 m x 20 m teaching block with a central corridor, two stairwells and four ground-floor exits. Synthetic data for development and demos; not a real building.",
+  "units": "m",
+  "grid": {
+    "cell_size_m": 0.5
+  },
+  "source": {
+    "type": "synthetic",
+    "notes": "Hand-authored for NIRGAMA 3D (repo folder FIREGUARD-3D). Headcounts are illustrative."
+  },
+  "floors": [
+    {
+      "id": "F0",
+      "name": "Ground Floor",
+      "level": 0,
+      "elevation_m": 0.0,
+      "height_m": 3.6
+    },
+    {
+      "id": "F1",
+      "name": "First Floor",
+      "level": 1,
+      "elevation_m": 3.6,
+      "height_m": 3.6
+    }
+  ],
+  "spaces": [
+    {
+      "id": "f0_corridor",
+      "floor": "F0",
+      "type": "corridor",
+      "name": "Ground Corridor",
+      "polygon": [[4, 8], [36, 8], [36, 12], [4, 12]],
+      "capacity": 100,
+      "default_occupancy": 0,
+      "accessible": true
+    },
+    {
+      "id": "f0_stair_w",
+      "floor": "F0",
+      "type": "stair",
+      "name": "West Stairwell (G)",
+      "polygon": [[0, 8], [4, 8], [4, 12], [0, 12]],
+      "capacity": 20,
+      "default_occupancy": 0,
+      "accessible": false
+    },
+    {
+      "id": "f0_stair_e",
+      "floor": "F0",
+      "type": "stair",
+      "name": "East Stairwell (G)",
+      "polygon": [[36, 8], [40, 8], [40, 12], [36, 12]],
+      "capacity": 20,
+      "default_occupancy": 0,
+      "accessible": false
+    },
+    {
+      "id": "f0_lobby",
+      "floor": "F0",
+      "type": "lobby",
+      "name": "Main Lobby",
+      "polygon": [[16, 0], [24, 0], [24, 8], [16, 8]],
+      "capacity": 40,
+      "default_occupancy": 5,
+      "accessible": true
+    },
+    {
+      "id": "f0_lab_a",
+      "floor": "F0",
+      "type": "room",
+      "name": "Physics Lab",
+      "polygon": [[0, 0], [16, 0], [16, 8], [0, 8]],
+      "capacity": 60,
+      "default_occupancy": 40,
+      "accessible": true
+    },
+    {
+      "id": "f0_workshop",
+      "floor": "F0",
+      "type": "room",
+      "name": "Workshop",
+      "polygon": [[24, 0], [40, 0], [40, 8], [24, 8]],
+      "capacity": 50,
+      "default_occupancy": 25,
+      "accessible": true
+    },
+    {
+      "id": "f0_seminar",
+      "floor": "F0",
+      "type": "room",
+      "name": "Seminar Room",
+      "polygon": [[0, 12], [14, 12], [14, 20], [0, 20]],
+      "capacity": 50,
+      "default_occupancy": 30,
+      "accessible": true
+    },
+    {
+      "id": "f0_auditorium",
+      "floor": "F0",
+      "type": "hall",
+      "name": "Auditorium",
+      "polygon": [[14, 12], [26, 12], [26, 20], [14, 20]],
+      "capacity": 90,
+      "default_occupancy": 80,
+      "accessible": true
+    },
+    {
+      "id": "f0_office",
+      "floor": "F0",
+      "type": "room",
+      "name": "Admin Office",
+      "polygon": [[26, 12], [40, 12], [40, 20], [26, 20]],
+      "capacity": 40,
+      "default_occupancy": 15,
+      "accessible": true
+    },
+    {
+      "id": "f1_corridor",
+      "floor": "F1",
+      "type": "corridor",
+      "name": "First Floor Corridor",
+      "polygon": [[4, 8], [36, 8], [36, 12], [4, 12]],
+      "capacity": 100,
+      "default_occupancy": 0,
+      "accessible": true
+    },
+    {
+      "id": "f1_stair_w",
+      "floor": "F1",
+      "type": "stair",
+      "name": "West Stairwell (1)",
+      "polygon": [[0, 8], [4, 8], [4, 12], [0, 12]],
+      "capacity": 20,
+      "default_occupancy": 0,
+      "accessible": false
+    },
+    {
+      "id": "f1_stair_e",
+      "floor": "F1",
+      "type": "stair",
+      "name": "East Stairwell (1)",
+      "polygon": [[36, 8], [40, 8], [40, 12], [36, 12]],
+      "capacity": 20,
+      "default_occupancy": 0,
+      "accessible": false
+    },
+    {
+      "id": "f1_library",
+      "floor": "F1",
+      "type": "room",
+      "name": "Library",
+      "polygon": [[16, 0], [24, 0], [24, 8], [16, 8]],
+      "capacity": 40,
+      "default_occupancy": 20,
+      "accessible": true
+    },
+    {
+      "id": "f1_lab_a",
+      "floor": "F1",
+      "type": "room",
+      "name": "Computer Lab",
+      "polygon": [[0, 0], [16, 0], [16, 8], [0, 8]],
+      "capacity": 60,
+      "default_occupancy": 45,
+      "accessible": true
+    },
+    {
+      "id": "f1_lab_b",
+      "floor": "F1",
+      "type": "room",
+      "name": "Electronics Lab",
+      "polygon": [[24, 0], [40, 0], [40, 8], [24, 8]],
+      "capacity": 60,
+      "default_occupancy": 35,
+      "accessible": true
+    },
+    {
+      "id": "f1_class_a",
+      "floor": "F1",
+      "type": "room",
+      "name": "Classroom A",
+      "polygon": [[0, 12], [14, 12], [14, 20], [0, 20]],
+      "capacity": 50,
+      "default_occupancy": 40,
+      "accessible": true
+    },
+    {
+      "id": "f1_class_b",
+      "floor": "F1",
+      "type": "room",
+      "name": "Classroom B",
+      "polygon": [[14, 12], [26, 12], [26, 20], [14, 20]],
+      "capacity": 50,
+      "default_occupancy": 35,
+      "accessible": true
+    },
+    {
+      "id": "f1_class_c",
+      "floor": "F1",
+      "type": "room",
+      "name": "Classroom C",
+      "polygon": [[26, 12], [40, 12], [40, 20], [26, 20]],
+      "capacity": 50,
+      "default_occupancy": 40,
+      "accessible": true
+    }
+  ],
+  "connections": [
+    {
+      "id": "d_f0_lab_a",
+      "kind": "door",
+      "name": "Physics Lab door",
+      "ends": [
+        {
+          "space": "f0_lab_a",
+          "at": [10, 8]
+        },
+        {
+          "space": "f0_corridor",
+          "at": [10, 8]
+        }
+      ],
+      "width_m": 1.2,
+      "accessible": true
+    },
+    {
+      "id": "d_f0_lobby",
+      "kind": "opening",
+      "name": "Lobby opening",
+      "ends": [
+        {
+          "space": "f0_lobby",
+          "at": [20, 8]
+        },
+        {
+          "space": "f0_corridor",
+          "at": [20, 8]
+        }
+      ],
+      "width_m": 3.0,
+      "accessible": true
+    },
+    {
+      "id": "d_f0_workshop",
+      "kind": "door",
+      "name": "Workshop door",
+      "ends": [
+        {
+          "space": "f0_workshop",
+          "at": [30, 8]
+        },
+        {
+          "space": "f0_corridor",
+          "at": [30, 8]
+        }
+      ],
+      "width_m": 1.2,
+      "accessible": true
+    },
+    {
+      "id": "d_f0_seminar",
+      "kind": "door",
+      "name": "Seminar Room door",
+      "ends": [
+        {
+          "space": "f0_seminar",
+          "at": [10, 12]
+        },
+        {
+          "space": "f0_corridor",
+          "at": [10, 12]
+        }
+      ],
+      "width_m": 1.0,
+      "accessible": true
+    },
+    {
+      "id": "d_f0_aud_1",
+      "kind": "door",
+      "name": "Auditorium door 1",
+      "ends": [
+        {
+          "space": "f0_auditorium",
+          "at": [18, 12]
+        },
+        {
+          "space": "f0_corridor",
+          "at": [18, 12]
+        }
+      ],
+      "width_m": 1.8,
+      "accessible": true
+    },
+    {
+      "id": "d_f0_aud_2",
+      "kind": "door",
+      "name": "Auditorium door 2",
+      "ends": [
+        {
+          "space": "f0_auditorium",
+          "at": [22, 12]
+        },
+        {
+          "space": "f0_corridor",
+          "at": [22, 12]
+        }
+      ],
+      "width_m": 1.8,
+      "accessible": true
+    },
+    {
+      "id": "d_f0_office",
+      "kind": "door",
+      "name": "Admin Office door",
+      "ends": [
+        {
+          "space": "f0_office",
+          "at": [32, 12]
+        },
+        {
+          "space": "f0_corridor",
+          "at": [32, 12]
+        }
+      ],
+      "width_m": 1.0,
+      "accessible": true
+    },
+    {
+      "id": "d_f0_stair_w",
+      "kind": "door",
+      "name": "West stairwell door (Ground)",
+      "ends": [
+        {
+          "space": "f0_stair_w",
+          "at": [4, 10]
+        },
+        {
+          "space": "f0_corridor",
+          "at": [4, 10]
+        }
+      ],
+      "width_m": 1.6,
+      "accessible": true
+    },
+    {
+      "id": "d_f0_stair_e",
+      "kind": "door",
+      "name": "East stairwell door (Ground)",
+      "ends": [
+        {
+          "space": "f0_stair_e",
+          "at": [36, 10]
+        },
+        {
+          "space": "f0_corridor",
+          "at": [36, 10]
+        }
+      ],
+      "width_m": 1.6,
+      "accessible": true
+    },
+    {
+      "id": "d_f1_lab_a",
+      "kind": "door",
+      "name": "Computer Lab door",
+      "ends": [
+        {
+          "space": "f1_lab_a",
+          "at": [10, 8]
+        },
+        {
+          "space": "f1_corridor",
+          "at": [10, 8]
+        }
+      ],
+      "width_m": 1.2,
+      "accessible": true
+    },
+    {
+      "id": "d_f1_library",
+      "kind": "door",
+      "name": "Library door",
+      "ends": [
+        {
+          "space": "f1_library",
+          "at": [20, 8]
+        },
+        {
+          "space": "f1_corridor",
+          "at": [20, 8]
+        }
+      ],
+      "width_m": 1.8,
+      "accessible": true
+    },
+    {
+      "id": "d_f1_lab_b",
+      "kind": "door",
+      "name": "Electronics Lab door",
+      "ends": [
+        {
+          "space": "f1_lab_b",
+          "at": [30, 8]
+        },
+        {
+          "space": "f1_corridor",
+          "at": [30, 8]
+        }
+      ],
+      "width_m": 1.2,
+      "accessible": true
+    },
+    {
+      "id": "d_f1_class_a",
+      "kind": "door",
+      "name": "Classroom A door",
+      "ends": [
+        {
+          "space": "f1_class_a",
+          "at": [10, 12]
+        },
+        {
+          "space": "f1_corridor",
+          "at": [10, 12]
+        }
+      ],
+      "width_m": 1.0,
+      "accessible": true
+    },
+    {
+      "id": "d_f1_class_b",
+      "kind": "door",
+      "name": "Classroom B door",
+      "ends": [
+        {
+          "space": "f1_class_b",
+          "at": [20, 12]
+        },
+        {
+          "space": "f1_corridor",
+          "at": [20, 12]
+        }
+      ],
+      "width_m": 1.0,
+      "accessible": true
+    },
+    {
+      "id": "d_f1_class_c",
+      "kind": "door",
+      "name": "Classroom C door",
+      "ends": [
+        {
+          "space": "f1_class_c",
+          "at": [32, 12]
+        },
+        {
+          "space": "f1_corridor",
+          "at": [32, 12]
+        }
+      ],
+      "width_m": 1.0,
+      "accessible": true
+    },
+    {
+      "id": "d_f1_stair_w",
+      "kind": "door",
+      "name": "West stairwell door (First)",
+      "ends": [
+        {
+          "space": "f1_stair_w",
+          "at": [4, 10]
+        },
+        {
+          "space": "f1_corridor",
+          "at": [4, 10]
+        }
+      ],
+      "width_m": 1.6,
+      "accessible": true
+    },
+    {
+      "id": "d_f1_stair_e",
+      "kind": "door",
+      "name": "East stairwell door (First)",
+      "ends": [
+        {
+          "space": "f1_stair_e",
+          "at": [36, 10]
+        },
+        {
+          "space": "f1_corridor",
+          "at": [36, 10]
+        }
+      ],
+      "width_m": 1.6,
+      "accessible": true
+    },
+    {
+      "id": "ex_main",
+      "kind": "exit",
+      "name": "Main entrance (step-free)",
+      "ends": [
+        {
+          "space": "f0_lobby",
+          "at": [20, 0]
+        },
+        {
+          "space": "OUTSIDE",
+          "at": [20, -1]
+        }
+      ],
+      "width_m": 2.4,
+      "accessible": true,
+      "accessibility": {
+        "step_free": true
+      }
+    },
+    {
+      "id": "ex_north",
+      "kind": "exit",
+      "name": "Auditorium rear exit",
+      "ends": [
+        {
+          "space": "f0_auditorium",
+          "at": [20, 20]
+        },
+        {
+          "space": "OUTSIDE",
+          "at": [20, 21]
+        }
+      ],
+      "width_m": 1.8,
+      "accessible": true,
+      "accessibility": {
+        "step_free": true
+      }
+    },
+    {
+      "id": "ex_west",
+      "kind": "exit",
+      "name": "West stairwell exit (2 steps down)",
+      "ends": [
+        {
+          "space": "f0_stair_w",
+          "at": [0, 10]
+        },
+        {
+          "space": "OUTSIDE",
+          "at": [-1, 10]
+        }
+      ],
+      "width_m": 1.4,
+      "accessible": false,
+      "accessibility": {
+        "step_free": false,
+        "notes": "Two external steps; no ramp."
+      }
+    },
+    {
+      "id": "ex_east",
+      "kind": "exit",
+      "name": "East stairwell exit (step-free)",
+      "ends": [
+        {
+          "space": "f0_stair_e",
+          "at": [40, 10]
+        },
+        {
+          "space": "OUTSIDE",
+          "at": [41, 10]
+        }
+      ],
+      "width_m": 1.4,
+      "accessible": true,
+      "accessibility": {
+        "step_free": true
+      }
+    },
+    {
+      "id": "st_west",
+      "kind": "stair",
+      "name": "West staircase",
+      "ends": [
+        {
+          "space": "f0_stair_w",
+          "at": [0.8, 10]
+        },
+        {
+          "space": "f1_stair_w",
+          "at": [3.2, 10]
+        }
+      ],
+      "width_m": 1.4,
+      "length_m": 6.5,
+      "rise_m": 3.6,
+      "accessible": false,
+      "accessibility": {
+        "step_free": false
+      }
+    },
+    {
+      "id": "st_east",
+      "kind": "stair",
+      "name": "East staircase",
+      "ends": [
+        {
+          "space": "f0_stair_e",
+          "at": [39.2, 10]
+        },
+        {
+          "space": "f1_stair_e",
+          "at": [36.8, 10]
+        }
+      ],
+      "width_m": 1.4,
+      "length_m": 6.5,
+      "rise_m": 3.6,
+      "accessible": false,
+      "accessibility": {
+        "step_free": false
+      }
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "col_aud_1",
+      "floor": "F0",
+      "kind": "column",
+      "polygon": [[17.7, 15.7], [18.3, 15.7], [18.3, 16.3], [17.7, 16.3]]
+    },
+    {
+      "id": "col_aud_2",
+      "floor": "F0",
+      "kind": "column",
+      "polygon": [[21.7, 15.7], [22.3, 15.7], [22.3, 16.3], [21.7, 16.3]]
+    },
+    {
+      "id": "eq_workshop_bench",
+      "floor": "F0",
+      "kind": "equipment",
+      "polygon": [[29, 2.5], [33, 2.5], [33, 4], [29, 4]]
+    }
+  ],
+  "extensions": {}
+}
